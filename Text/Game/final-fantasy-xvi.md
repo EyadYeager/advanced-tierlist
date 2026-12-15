@@ -57,7 +57,7 @@ The second phase was even more insane with Bahamut now being even larger and hav
 
 This is where Clive comes back and you fight as him whilst Joshua starts to help you in the battle. I absolutely loved this part of the fight, it felt like a long-awated moment where the two brothers are fighting together. This is what I really wanted for them to have this great reunion so what better way to do it than make them fight together and there are attacks in this fight that you only use in this battle here like the new Ifrit Eikon ability where he shoots fire from his mouth now Joshua also does the same. Little things like that really sells it for me that, even though they haven't seen eachother in a long time, it still feels like they have been together since forever. It truly makes you feel like that for sure are brothers. Love it.
 
-<img src="img/game/ffxvi/BahmutFusion.jpg" class="modal-smallimg">
+<img src="img/game/ffxvi/BahamutFusion.jpg" class="modal-smallimg">
 
 #### Final Phase
 
