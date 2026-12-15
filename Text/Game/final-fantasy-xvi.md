@@ -65,21 +65,32 @@ The final phase was the absolute peak of epicness with Bahamut now being a god-l
 
 <img src="img/game/ffxvi/BahamutFinal.jpg" class="modal-smallimg">
 
+--- 
+
 ### Odin
 
 The Odin fight was also another major highlight for me in the game. I absolutely love the design of Odin as an Eikon, he is definitely my favourite Eikon in terms of design, it is so unique and different from all of the other Eikons we have seen so far. The fight itself was also super fun with so many cool mechanics and phases to it. I love how it truly feels like you are alone vs Barnabas, with so many differnt phases. The arena with the atmosphere is also just perfect.
+
+<img src="img/game/ffxvi/Odin.jpg" class="modal-smallimg">
 
 #### Barnabas phase
 
 I really like how you fight Barnabas throughout the entire game multiple times and each time he gets stronger and stronger slowly making you more comfortable with him and his moveset, while still adding more complexity to it. So by the time you reach the Odin fight you are super used to his moveset and you can perform really well which makes the fight feel more fluid and fast-paced, like this is how the fight was supposed to feel.
 
+<img src="img/game/ffxvi/Barnabas.jpg" class="modal-smallimg">
+
 #### Odin phase
 
 The Odin phase is where the fight really picks up with so many new mechanics and attacks to learn. I love how Odin has so many differnt forms and each form has its own unique attacks and it catches you off guard. It really keeps you on your toes and makes the fight feel fresh and exciting throughout. The final part where he summons the Gungnir and you have to dodge through all of the attacks is absolutely insane, it is such a cool way to end the fight with a bang. Overall the Odin fight is an absolute masterpiece of a boss fight, it has everything you could want in a boss fight and more. Truly unforgettable experience.
 
+<img src="img/game/ffxvi/OdinTransformed.jpg" class="modal-smallimg">
+
+
 #### Final Phase
 
 This is the part where he is semi-awakend and it just feels like the most DMC-like fight ever. His attacks and moves are very stylish fast-paced and cool very reminiscent of Vergil from DMC. I am ofcourse quite biased for that, so I naturally loved this phase a lot. Bahamut made you feel like you are fighting with your brother against an overwhelming force of godlike power, but this feels like the perfect 1v1 duel of pure skill and power. Truly amazing.
+
+<img src="img/game/ffxvi/OdinFinal.jpg" class="modal-smallimg">
 
 ---
 
