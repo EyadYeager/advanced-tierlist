@@ -98,6 +98,8 @@ This is the part where he is semi-awakend and it just feels like the most DMC-li
 
 What I find exceptional in this game is the world. It feels very alive I love how there are things happening in the world whilst you are in a completely different area of the continent and eventually it has a sever impact and outcome on the rest of the story and the world, so much so that almost every single npc has a line about the continent at that exact moment. It is such a rich world that was splendidly made and presented.
 
+<img src="img/game/ffxvi/World.jpg" class="modal-smallimg">
+
 ---
 
 ## 🎙️ Voice Acting & Character Development
