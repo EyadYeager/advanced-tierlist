@@ -34,7 +34,12 @@ The Ifrit fight was the first fight that really impressed me and got me hooked. 
 
 The fight was absolutely amazing. I loved how it started off with just clive vs Hugo, but then it slowly escalates the battle both literally and figuratively. With each fight he becomes bigger and stronger into eventually that monstrously large titan in which has such a banger of an ost playing in the background. That guitar riff hits very hard and felt very grundgy. I love it because of hit how it sounded but also because it was unexpected since it was the modern sounding we have ever gotten up until then.
 
+<img src="img/game/ffxvi/Titan.jpg" class="modal-smallimg">
+
+
 The running sequence you do to reach the Titan Lost is ingrained in my brain, it is simply so cool. There is no other way of discribing it.
+
+<img src="img/game/ffxvi/TitanLost.jpg" class="modal-smallimg">
 
 ### Bahamut
 
