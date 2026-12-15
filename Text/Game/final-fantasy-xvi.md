@@ -44,6 +44,9 @@ Bahamut was a major highlight for me in the game. To me so far this is the absol
 
 The first phase was already insane with the scale of Bahamut being so large and the initial cutscene getting into the fight was so cool, where clive just stood there and took the full blast of Bahamut and immidiately transforming blocking the attack and saving everyone it was beautifully done.
 
+<img src="img/game/ffxvi/Bahamut.jpg" class="modal-smallimg">
+
+
 Then in comes the battle with Bahamut. First things off I wasn't expecting to fight Bahamut in the game at all since I was thinking that he was going to be a good guy therefore we won't fight him, however I was happily proven wrong. I love this fight. Bahamut has such a cool Eikon design, second only to Odin. The fight immidiately starts off with Clive in Ifrit mode, so it wasn't playing with me at all. It is always nice to be able to fight as Ifrit and here is where he gets another attack as Ifrit. So it was a blast doing this part of the fight, but compared to what comes next this doesn't compare at all.
 
 #### Phase 2
@@ -54,9 +57,13 @@ The second phase was even more insane with Bahamut now being even larger and hav
 
 This is where Clive comes back and you fight as him whilst Joshua starts to help you in the battle. I absolutely loved this part of the fight, it felt like a long-awated moment where the two brothers are fighting together. This is what I really wanted for them to have this great reunion so what better way to do it than make them fight together and there are attacks in this fight that you only use in this battle here like the new Ifrit Eikon ability where he shoots fire from his mouth now Joshua also does the same. Little things like that really sells it for me that, even though they haven't seen eachother in a long time, it still feels like they have been together since forever. It truly makes you feel like that for sure are brothers. Love it.
 
+<img src="img/game/ffxvi/BahmutFusion.jpg" class="modal-smallimg">
+
 #### Final Phase
 
 The final phase was the absolute peak of epicness with Bahamut now being a god-like entity. This is the apex of the fight, after you thought you had beaten Bahamut with an absolutely magnificent cutscene of both of the brothers cooperating. Bahamut unleashes his true strength and gets even stronger. Clive and Joshua then unexpectedly fuse together to make a somehow even cooler version of Ifrit. The fight is so out of this world that it literally takes place in space and the visual effects of the fight is absolutely glamours in all of the best ways. It is the most anime fight you will get nothing short of pure adrenaline. The music here is also absolutely insane, one of the best tracks in the entire game for sure. It really fully brings out all of the epicness in the fight to a whole another degree. Absolute best in terms of colossal magnitude of fights.
+
+<img src="img/game/ffxvi/BahamutFinal.jpg" class="modal-smallimg">
 
 ### Odin
 
