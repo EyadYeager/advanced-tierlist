@@ -36,7 +36,6 @@ The fight was absolutely amazing. I loved how it started off with just clive vs 
 
 <img src="img/game/ffxvi/Titan.jpg" class="modal-smallimg">
 
-
 The running sequence you do to reach the Titan Lost is ingrained in my brain, it is simply so cool. There is no other way of discribing it.
 
 <img src="img/game/ffxvi/TitanLost.jpg" class="modal-smallimg">
@@ -50,7 +49,6 @@ Bahamut was a major highlight for me in the game. To me so far this is the absol
 The first phase was already insane with the scale of Bahamut being so large and the initial cutscene getting into the fight was so cool, where clive just stood there and took the full blast of Bahamut and immidiately transforming blocking the attack and saving everyone it was beautifully done.
 
 <img src="img/game/ffxvi/Bahamut.jpg" class="modal-smallimg">
-
 
 Then in comes the battle with Bahamut. First things off I wasn't expecting to fight Bahamut in the game at all since I was thinking that he was going to be a good guy therefore we won't fight him, however I was happily proven wrong. I love this fight. Bahamut has such a cool Eikon design, second only to Odin. The fight immidiately starts off with Clive in Ifrit mode, so it wasn't playing with me at all. It is always nice to be able to fight as Ifrit and here is where he gets another attack as Ifrit. So it was a blast doing this part of the fight, but compared to what comes next this doesn't compare at all.
 
@@ -70,7 +68,7 @@ The final phase was the absolute peak of epicness with Bahamut now being a god-l
 
 <img src="img/game/ffxvi/BahamutFinal.jpg" class="modal-smallimg">
 
---- 
+---
 
 ### Odin
 
@@ -90,7 +88,6 @@ The Odin phase is where the fight really picks up with so many new mechanics and
 
 <img src="img/game/ffxvi/OdinTransformed.jpg" class="modal-smallimg">
 
-
 #### Final Phase
 
 This is the part where he is semi-awakend and it just feels like the most DMC-like fight ever. His attacks and moves are very stylish fast-paced and cool very reminiscent of Vergil from DMC. I am ofcourse quite biased for that, so I naturally loved this phase a lot. Bahamut made you feel like you are fighting with your brother against an overwhelming force of godlike power, but this feels like the perfect 1v1 duel of pure skill and power. Truly amazing.
@@ -102,6 +99,7 @@ This is the part where he is semi-awakend and it just feels like the most DMC-li
 ## 🗺️ The wonderful and rich world of Valisthea
 
 What I find exceptional in this game is the world. It feels very alive I love how there are things happening in the world whilst you are in a completely different area of the continent and eventually it has a sever impact and outcome on the rest of the story and the world, so much so that almost every single npc has a line about the continent at that exact moment. It is such a rich world that was splendidly made and presented.
+
 <div class="modal-collage">
 <img src="img/game/ffxvi/FireSword.jpg" class="modal-smallimg">
 <img src="img/game/ffxvi/World.jpg" class="modal-smallimg">
