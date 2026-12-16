@@ -34,7 +34,11 @@ The Ifrit fight was the first fight that really impressed me and got me hooked. 
 
 The fight was absolutely amazing. I loved how it started off with just clive vs Hugo, but then it slowly escalates the battle both literally and figuratively. With each fight he becomes bigger and stronger into eventually that monstrously large titan in which has such a banger of an ost playing in the background. That guitar riff hits very hard and felt very grundgy. I love it because of hit how it sounded but also because it was unexpected since it was the modern sounding we have ever gotten up until then.
 
+<img src="img/game/ffxvi/Titan.jpg" class="modal-smallimg">
+
 The running sequence you do to reach the Titan Lost is ingrained in my brain, it is simply so cool. There is no other way of discribing it.
+
+<img src="img/game/ffxvi/TitanLost.jpg" class="modal-smallimg">
 
 ### Bahamut
 
@@ -44,35 +48,56 @@ Bahamut was a major highlight for me in the game. To me so far this is the absol
 
 The first phase was already insane with the scale of Bahamut being so large and the initial cutscene getting into the fight was so cool, where clive just stood there and took the full blast of Bahamut and immidiately transforming blocking the attack and saving everyone it was beautifully done.
 
+<img src="img/game/ffxvi/CliveTanking.jpg" class="modal-smallimg">
+
 Then in comes the battle with Bahamut. First things off I wasn't expecting to fight Bahamut in the game at all since I was thinking that he was going to be a good guy therefore we won't fight him, however I was happily proven wrong. I love this fight. Bahamut has such a cool Eikon design, second only to Odin. The fight immidiately starts off with Clive in Ifrit mode, so it wasn't playing with me at all. It is always nice to be able to fight as Ifrit and here is where he gets another attack as Ifrit. So it was a blast doing this part of the fight, but compared to what comes next this doesn't compare at all.
+
+<img src="img/game/ffxvi/Bahamut.jpg" class="modal-smallimg">
 
 #### Phase 2
 
 The second phase was even more insane with Bahamut now being even larger and having even more devastating attacks. This was another surprise I didn't expect to play once more as Joshua in Phoenix form. I really was just enjoying the spectacle of Bahamut's attacks and the maneuver of Joshua when he dodges, just all in all really beautiful colours and effects in this fight.
 
+<img src="img/game/ffxvi/Phoenix.jpg" class="modal-smallimg">
+
+
 #### Phase 3
 
 This is where Clive comes back and you fight as him whilst Joshua starts to help you in the battle. I absolutely loved this part of the fight, it felt like a long-awated moment where the two brothers are fighting together. This is what I really wanted for them to have this great reunion so what better way to do it than make them fight together and there are attacks in this fight that you only use in this battle here like the new Ifrit Eikon ability where he shoots fire from his mouth now Joshua also does the same. Little things like that really sells it for me that, even though they haven't seen eachother in a long time, it still feels like they have been together since forever. It truly makes you feel like that for sure are brothers. Love it.
+
+<img src="img/game/ffxvi/BahamutFusion.jpg" class="modal-smallimg">
 
 #### Final Phase
 
 The final phase was the absolute peak of epicness with Bahamut now being a god-like entity. This is the apex of the fight, after you thought you had beaten Bahamut with an absolutely magnificent cutscene of both of the brothers cooperating. Bahamut unleashes his true strength and gets even stronger. Clive and Joshua then unexpectedly fuse together to make a somehow even cooler version of Ifrit. The fight is so out of this world that it literally takes place in space and the visual effects of the fight is absolutely glamours in all of the best ways. It is the most anime fight you will get nothing short of pure adrenaline. The music here is also absolutely insane, one of the best tracks in the entire game for sure. It really fully brings out all of the epicness in the fight to a whole another degree. Absolute best in terms of colossal magnitude of fights.
 
+<img src="img/game/ffxvi/BahamutFinal.jpg" class="modal-smallimg">
+
+---
+
 ### Odin
 
 The Odin fight was also another major highlight for me in the game. I absolutely love the design of Odin as an Eikon, he is definitely my favourite Eikon in terms of design, it is so unique and different from all of the other Eikons we have seen so far. The fight itself was also super fun with so many cool mechanics and phases to it. I love how it truly feels like you are alone vs Barnabas, with so many differnt phases. The arena with the atmosphere is also just perfect.
+
+<img src="img/game/ffxvi/Odin.jpg" class="modal-smallimg">
 
 #### Barnabas phase
 
 I really like how you fight Barnabas throughout the entire game multiple times and each time he gets stronger and stronger slowly making you more comfortable with him and his moveset, while still adding more complexity to it. So by the time you reach the Odin fight you are super used to his moveset and you can perform really well which makes the fight feel more fluid and fast-paced, like this is how the fight was supposed to feel.
 
+<img src="img/game/ffxvi/Barnabas.jpg" class="modal-smallimg">
+
 #### Odin phase
 
 The Odin phase is where the fight really picks up with so many new mechanics and attacks to learn. I love how Odin has so many differnt forms and each form has its own unique attacks and it catches you off guard. It really keeps you on your toes and makes the fight feel fresh and exciting throughout. The final part where he summons the Gungnir and you have to dodge through all of the attacks is absolutely insane, it is such a cool way to end the fight with a bang. Overall the Odin fight is an absolute masterpiece of a boss fight, it has everything you could want in a boss fight and more. Truly unforgettable experience.
 
+<img src="img/game/ffxvi/OdinTransformed.jpg" class="modal-smallimg">
+
 #### Final Phase
 
 This is the part where he is semi-awakend and it just feels like the most DMC-like fight ever. His attacks and moves are very stylish fast-paced and cool very reminiscent of Vergil from DMC. I am ofcourse quite biased for that, so I naturally loved this phase a lot. Bahamut made you feel like you are fighting with your brother against an overwhelming force of godlike power, but this feels like the perfect 1v1 duel of pure skill and power. Truly amazing.
+
+<img src="img/game/ffxvi/OdinFinal.jpg" class="modal-smallimg">
 
 ---
 
@@ -80,10 +105,20 @@ This is the part where he is semi-awakend and it just feels like the most DMC-li
 
 What I find exceptional in this game is the world. It feels very alive I love how there are things happening in the world whilst you are in a completely different area of the continent and eventually it has a sever impact and outcome on the rest of the story and the world, so much so that almost every single npc has a line about the continent at that exact moment. It is such a rich world that was splendidly made and presented.
 
+<div class="modal-collage">
+<img src="img/game/ffxvi/FireSword.jpg" class="modal-smallimg">
+<img src="img/game/ffxvi/World.jpg" class="modal-smallimg">
+<img src="img/game/ffxvi/Typhoon.jpg" class="modal-smallimg">
+<img src="img/game/ffxvi/WorldMap.jpg" class="modal-smallimg">
+</div>
+
 ---
 
 ## 🎙️ Voice Acting & Character Development
 
-The voice acting in Final Fantasy XVI is top-notch. It truly feels authentic with the voice actors and the different accents every character has and how their upbringing and their history is clearly presented with even the way they speak. It really adds so much more depth to the characters and the world they live in. I especially love Clive's voice actor, he truly brings out the character's personality and emotions perfectly. The character development throughout the game is also very well done, with each character having their own unique arc and growth throughout the story. It truly makes you care about the characters and their journey. Clive has such a great voice actor who truly brings out his emotions so perfectly, especially whenever he started griveving, it felt so real and authentic. I really felt him, even though I don't personally relate to him at all. It was simply that good and Torgal is best boy.
+The voice acting in Final Fantasy XVI is top-notch. It truly feels authentic with the voice actors and the different accents every character has and how their upbringing and their history is clearly presented with even the way they speak. It really adds so much more depth to the characters and the world they live in. I especially love Clive's voice actor, he truly brings out the character's personality and emotions perfectly. The character development throughout the game is also very well done, with each character having their own unique arc and growth throughout the story. It truly makes you care about the characters and their journey. Clive has such a great voice actor who truly brings out his emotions so perfectly, especially whenever he started griveving, it felt so real and authentic. I really felt him, even though I don't personally relate to him at all. It was simply that good.
 
+<img src="img/game/ffxvi/Clive.jpg" class="modal-smallimg">
+<br>
+ Also Torgal is best boy.
 <img src="img/game/ffxvi/TorgalCliveGIF.gif" class="modal-smallimg">
