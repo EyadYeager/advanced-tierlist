@@ -65,3 +65,9 @@ Midra is a lot of people's favourite boss for a reason and I do really enjoy fig
 Of course his design is worth mentioning, his decrepit look and rotting body with the contrast of his pure and luminating head is just a thing of beauty.
 
 <img src="img/game/elden-ring/Midra.jpg" class="modal-smallimg">
+
+### DragonKin Solider of Nokstella
+
+This one right here is my pick for the most underrated boss. I don't know what it is exactly about him, but I simply really like his design a lot. I find him really sick and terrifying whenever he comes at you. He is such an interesting take on a dragon-like being. <br> Then the cherry on top is the lightining second phase. I wasn't expecting him to have a second phase at all, however it was a welcoming surprise for sure. <br> Finally is the arena. I have no clue what is up with that gigantic corpse on that even bigger throne is all about. Then there is all these normal-sized corpses who look like they are seeking salvation to this giant king. I really dig it. I think that it really fits with the vibe of the place, it also gives it a little mystery about what happened here. Of course the dragonkin's design with his rotting stomach and wings hints that maybe he was around before all these people died. Like he is protecting their remains...
+
+<img src="img/game/elden-ring/Dragonkin.jpg" class="modal-smallimg">
