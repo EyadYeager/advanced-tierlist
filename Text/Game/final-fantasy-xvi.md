@@ -48,13 +48,18 @@ Bahamut was a major highlight for me in the game. To me so far this is the absol
 
 The first phase was already insane with the scale of Bahamut being so large and the initial cutscene getting into the fight was so cool, where clive just stood there and took the full blast of Bahamut and immidiately transforming blocking the attack and saving everyone it was beautifully done.
 
-<img src="img/game/ffxvi/Bahamut.jpg" class="modal-smallimg">
+<img src="img/game/ffxvi/CliveTanking.jpg" class="modal-smallimg">
 
 Then in comes the battle with Bahamut. First things off I wasn't expecting to fight Bahamut in the game at all since I was thinking that he was going to be a good guy therefore we won't fight him, however I was happily proven wrong. I love this fight. Bahamut has such a cool Eikon design, second only to Odin. The fight immidiately starts off with Clive in Ifrit mode, so it wasn't playing with me at all. It is always nice to be able to fight as Ifrit and here is where he gets another attack as Ifrit. So it was a blast doing this part of the fight, but compared to what comes next this doesn't compare at all.
+
+<img src="img/game/ffxvi/Bahamut.jpg" class="modal-smallimg">
 
 #### Phase 2
 
 The second phase was even more insane with Bahamut now being even larger and having even more devastating attacks. This was another surprise I didn't expect to play once more as Joshua in Phoenix form. I really was just enjoying the spectacle of Bahamut's attacks and the maneuver of Joshua when he dodges, just all in all really beautiful colours and effects in this fight.
+
+<img src="img/game/ffxvi/Phoenix.jpg" class="modal-smallimg">
+
 
 #### Phase 3
 
